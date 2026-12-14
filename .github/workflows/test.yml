@@ -1,0 +1,19 @@
+name: Test reader
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -I tools/tests/test_read_events.py
+      - name: events.json is valid JSON with at least one event
+        run: python3 -I -c "import json; d=json.load(open('events.json')); assert d['events'], 'no events'"

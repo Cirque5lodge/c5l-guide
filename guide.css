@@ -127,6 +127,15 @@ h1 {
 .times dt { font-weight: 600; font-size: 1.0625rem; color: var(--rust); }
 .times dd { font: 400 clamp(2.4rem, 11vw, 3.75rem)/1.05 var(--serif); letter-spacing: -.03em; }
 .notes { margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid #11283633; display: grid; gap: .5rem; }
+/* What's on: written by guide.js from events.json. Hidden until it has something to show. */
+.whatson { padding: 1.5rem 0; background: var(--paper); color: var(--ink); }
+.whatson[hidden] { display: none; }
+.events { margin-top: 1.25rem; display: grid; border-top: 1px solid #11283633; }
+.events li { display: grid; gap: .1rem; padding: .85rem 0; border-bottom: 1px solid #11283633; }
+.events .when { font-weight: 600; color: var(--rust); }
+.events .what { font-size: 1.125rem; }
+.events .where { font-size: .9375rem; opacity: .8; }
+.source { margin-top: 1rem; font-size: .9375rem; max-width: 32rem; }
 .area { padding: 1.5rem 0 3.5rem; background: var(--paper); color: var(--ink); }
 .area p { margin-top: .75rem; max-width: 32rem; }
 
@@ -155,5 +164,9 @@ footer a { color: var(--white); text-underline-offset: .2em; }
   .grid-mountain { grid-template-columns: repeat(3, 1fr); }
   .grid-mountain li:first-child { grid-column: auto; aspect-ratio: 4 / 3; }
   .stay { padding: 4rem 0 2rem; }
+  .whatson { padding: 2rem 0; }
+  .events li { grid-template-columns: 11rem 1fr; column-gap: 1.5rem; align-items: baseline; }
+  .events .when { grid-row: span 2; }
+  .events .where { grid-column: 2; }
   .times { gap: 2rem 5rem; }
 }

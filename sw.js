@@ -1,7 +1,7 @@
 // Offline copy: after the first visit the guide opens without signal.
 // Files are cached as they are first fetched; the page itself is always tried on the network first.
 // Bump CACHE when any file changes.
-const CACHE = "c5l-guide-1";
+const CACHE = "c5l-guide-2";
 const CORE = ["./", "index.html", "guide.css", "icon.svg", "guide.js",
   "fonts/gelasio-latin-400.woff2", "fonts/gelasio-latin-ext-400.woff2",
   "fonts/selawik-300.woff2", "fonts/selawik-400.woff2", "fonts/selawik-600.woff2",
@@ -23,8 +23,10 @@ self.addEventListener("fetch", (e) => {
   const req = e.request;
   if (req.method !== "GET" || new URL(req.url).origin !== location.origin) return;
   const isPage = req.mode === "navigate";
+  // events.json changes daily: network first, the saved copy only when offline.
+  const fresh = isPage || new URL(req.url).pathname.endsWith("/events.json");
   e.respondWith(
-    (isPage ? fetch(req).catch(() => caches.match(req, { ignoreSearch: true }) || caches.match("index.html"))
+    (fresh ? fetch(req).catch(() => caches.match(req, { ignoreSearch: true }).then((hit) => hit || (isPage ? caches.match("index.html") : undefined)))
             : caches.match(req).then((hit) => hit || fetch(req)))
       .then((res) => {
         if (res && res.ok) { const copy = res.clone(); caches.open(CACHE).then((c) => c.put(req, copy)); }
