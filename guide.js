@@ -69,3 +69,26 @@ if ("serviceWorker" in navigator && location.protocol !== "file:") {
     .then(function (data) { if (data) render(data); })
     .catch(function () {});
 })();
+
+// Games page: pick how many are playing and only the games that fit stay on the shelf.
+(function () {
+  var box = document.getElementById("players"), shelf = document.getElementById("shelf"), found = document.getElementById("found");
+  if (!box || !shelf || !found) return;
+  var buttons = [].slice.call(box.querySelectorAll("button")), games = [].slice.call(shelf.children);
+  function show(n) {
+    var count = 0;
+    games.forEach(function (g) {
+      var fits = !n || (n >= +g.dataset.min && n <= +g.dataset.max);
+      g.hidden = !fits;
+      if (fits) count += 1;
+    });
+    buttons.forEach(function (b) { b.setAttribute("aria-pressed", String(+b.dataset.n === n)); });
+    found.textContent = n ? count + " games fit. Tap the number again to see them all." : "Pick a number to see which games fit.";
+  }
+  box.addEventListener("click", function (e) {
+    var b = e.target.closest("button");
+    if (b) show(b.getAttribute("aria-pressed") === "true" ? 0 : +b.dataset.n);
+  });
+  show(0);
+  box.hidden = false;
+})();

@@ -1,15 +1,17 @@
 // Offline copy: after the first visit the guide opens without signal.
 // Files are cached as they are first fetched; the page itself is always tried on the network first.
 // Bump CACHE when any file changes.
-const CACHE = "c5l-guide-2";
-const CORE = ["./", "index.html", "guide.css", "icon.svg", "guide.js",
+const CACHE = "c5l-guide-3";
+const CORE = ["./", "index.html", "house.html", "things-to-do.html", "food.html", "games.html", "credits.html", "guide.css", "icon.svg", "guide.js",
   "fonts/gelasio-latin-400.woff2", "fonts/gelasio-latin-ext-400.woff2",
   "fonts/selawik-300.woff2", "fonts/selawik-400.woff2", "fonts/selawik-600.woff2",
-  "img/hero-900.webp",
+  "img/hero-900.webp", "img/glass-900.webp", "img/summit-900.webp", "img/fireside.webp",
+  "img/gate.webp", "img/lift.webp", "img/pheasant.webp",
   "img/front-door.webp", "img/entrance.webp", "img/garden.webp", "img/living.webp", "img/dining.webp",
   "img/woodfire.webp", "img/bedroom-1.webp", "img/bedroom-2.webp",
   "img/sunset-peaks.webp", "img/chairlift.webp", "img/snow-gums.webp"];
-// hero-1800.webp (big screens only) is cached the first time a big screen asks for it.
+// Photos in img/web are not in this list, to keep the first visit small: each is saved once it has been seen.
+// The -1600 and -1800 photos (big screens only) are cached the first time a big screen asks for it.
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(CORE)).then(() => self.skipWaiting()));
