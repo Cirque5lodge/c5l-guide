@@ -1,8 +1,8 @@
 // Offline copy: after the first visit the guide opens without signal.
 // Files are cached as they are first fetched; the page itself is always tried on the network first.
 // Bump CACHE when any file changes.
-const CACHE = "c5l-guide-2";
-const CORE = ["./", "index.html", "guide.css", "icon.svg", "guide.js",
+const CACHE = "c5l-guide-3";
+const CORE = ["./", "index.html", "house.html", "things-to-do.html", "food.html", "games.html", "guide.css", "icon.svg", "guide.js",
   "fonts/gelasio-latin-400.woff2", "fonts/gelasio-latin-ext-400.woff2",
   "fonts/selawik-300.woff2", "fonts/selawik-400.woff2", "fonts/selawik-600.woff2",
   "img/hero-900.webp",

@@ -1,6 +1,6 @@
 # Cirque 5 Lodge guest guide
 
-A one-page public guide for guests, reached from a QR code on the lodge TV and the fridge card.
+A small public guide (a home page and four inner pages) for guests, reached from a QR code on the lodge TV and the fridge card.
 Plain static files: no server, no database, no tracking, no cookies. The page asks no other site for anything; the "What's on" list is read once a day by a GitHub Action (see below).
 It is not connected to the lodge PC, the panel or bookings. Nothing here is private: no Wi-Fi password.
 
@@ -11,7 +11,11 @@ Selawik fonts (SIL OFL, licences in `fonts/`), the lodge crest and the logo's or
 
 | File | What |
 |---|---|
-| `index.html` | The page: welcome, live view link, story (placeholder), gallery, check-in and check-out, area |
+| `index.html` | Home: menu, live view link, the owners' welcome, gallery, check-in and check-out, events, area |
+| `house.html` | Contacts, house notes, how things work, bins, checking out |
+| `things-to-do.html` | Swimming, walks, family days, bikes, horses, wine, winter, shuttle, drive times, calendar |
+| `food.html` | Places to eat, and groceries |
+| `games.html` | Board games and badminton |
 | `guide.css` | All styles. Mobile first, one breakpoint at 701px |
 | `guide.js`, `sw.js` | Registers the offline copy (after one visit the page opens with no signal) and draws the "What's on" list from `events.json` |
 | `events.json` | Next 8 weeks of local events. Written by the Action, never by hand |
@@ -69,17 +73,32 @@ The same address is on the lodge TV, in the Wi-Fi card. Never print the Wi-Fi pa
 
 ## Changing it
 
-- **Text:** edit `index.html`. The story is a placeholder in the `story` section: replace the paragraph.
+- **Text:** edit the page. The header, tabs and footer are repeated in each inner page, so change all four.
+- **New page:** add it to the menu in `index.html`, the tabs in each inner page, and `CORE` in `sw.js`.
 - **Check-in and check-out times:** the `times` list in the `stay` section.
 - **Photos:** add the file to `tools/build-images.sh`, run it, then add the `<li>` to the gallery with real alt text.
 - **Events:** never edit `events.json` by hand; the next run overwrites it.
-- **After any change** to a file the page loads, bump `CACHE` in `sw.js` (for example `c5l-guide-2`) so guests who
+- **After any change** to a file the page loads, bump `CACHE` in `sw.js` (add one to the number) so guests who
   visited before get the new version.
+
+## Where the text comes from
+
+The owners' guest folder at the lodge, photographed 22 Dec 2026. Never copied here, because the page is public: the
+Wi-Fi password and where the key lockbox is. Changed from the folder, because it was wrong or contradicted itself:
+
+- Fire information line: now VicEmergency 1800 226 226 (the folder had the old bushfire line, 1800 240 667).
+- Power outages: now AusNet 13 17 99 (the folder had 13 16 88, which is no Victorian power company's number).
+- Mt Buller via ferrata: ages 13 and over, with height, weight and experience rules (the folder said all ages and fitness levels).
+- Telephone Box Junction cafe opens in winter only, so the summer ideas no longer send people there for coffee.
+- Mansfield is 23 minutes away (the folder said both 15 and 23).
+- No fire in the hearth in the summer ideas: the house rules say never in summer.
+- Mt Buller's height (1,861 m in the folder) is left out; the summit is about 1,805 m.
+
+Prices, hours and shuttle times go out of date. Check them each season.
 
 ## Needs the owners
 
-- The real story (the placeholder says it is coming; nothing about history has been invented).
+- The real story of the lodge, if they want one. The welcome from their folder stands there now.
 - Check the photo captions and alt text say what the owners would say.
-- Whether to keep the Wi-Fi line ("on the lodge TV") or drop it.
 - The "chairlift at sunset", "sunset on the ridges" and "snow gums" photos are from the lodge's website set;
   confirm where they were taken before captions name a place.
