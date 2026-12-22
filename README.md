@@ -17,6 +17,7 @@ The arch is the lodge's stained-glass front door: it frames the menu photos and 
 | `things-to-do.html` | Swimming, walks, family days, bikes, horses, wine, winter, shuttle, drive times, calendar |
 | `food.html` | Places to eat, and groceries |
 | `games.html` | Board games and badminton |
+| `credits.html` | Who took each photo from outside, with its licence. Linked from every footer |
 | `guide.css` | All styles. Mobile first, one breakpoint at 701px |
 | `guide.js`, `sw.js` | Registers the offline copy (after one visit the page opens with no signal) and draws the "What's on" list from `events.json` |
 | `events.json` | Next 8 weeks of local events. Written by the Action, never by hand |
@@ -24,13 +25,16 @@ The arch is the lodge's stained-glass front door: it frames the menu photos and 
 | `.github/workflows/events.yml` | Runs the reader daily at 20:17 UTC (about 7am Melbourne) and commits `events.json` if it changed |
 | `fonts/` | Gelasio and Selawik, copied from the lodge TV |
 | `img/` | Resized WebP copies of the lodge photos, all EXIF and GPS removed |
+| `img/web/` | Photos of the area from Wikimedia Commons and Flickr (CC0, CC BY, CC BY-SA). Adding one: check the licence at its source and add it to `credits.html` |
 | `icon.svg` | Tab icon |
 | `_headers` | Security and cache headers for Cloudflare Pages and Netlify |
 | `tools/build-images.sh` | Rebuilds `img/` from the lodge photos (folders given in `PHOTOS_WEB` and `PHOTOS_AIR`) |
 | `tools/make-glass.py` | Draws the leadlight pictures (inline SVG in `games.html` and the home menu) |
+| `tools/make-tiles.py` | Draws the small square pictures for places with no free photo |
 | `tools/make-card.py`, `print/` | The fridge card |
 
-The whole site is about 2.5 MB, saved on the first visit so every page opens offline.
+About 2.5 MB is saved on the first visit, so every page opens offline. The photos in `img/web/` (3.3 MB) are not: each is saved once it has been seen.
+Places with no free photo have a drawing. Never use a stock photo of somewhere else for them.
 
 ## What's on (events.json)
 

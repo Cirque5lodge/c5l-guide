@@ -220,6 +220,25 @@ h1 {
 .band img { width: 100%; height: clamp(16rem, 48vw, 34rem); object-fit: cover; }
 .band figcaption { position: absolute; inset: auto 0 0; padding: 3rem var(--gutter) .9rem; color: #fff; font-size: 1rem; background: linear-gradient(#07203300, #072033cc); }
 
+/* Pictures of real places. Credits are in credits.html. */
+.pic { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; margin-bottom: 1rem; border-radius: .4rem; background: #c5d5dc; }
+.wide { position: relative; margin: 1.5rem 0 0; overflow: hidden; border-radius: .4rem; background: #c5d5dc; }
+.wide img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+.wide figcaption { position: absolute; inset: auto 0 0; padding: 2.5rem 1rem .7rem; color: #fff; font-size: 1rem; background: linear-gradient(#07203300, #072033cc); }
+.wide + article { margin-top: 2rem; }
+.spot { display: grid; grid-template-columns: 5rem 1fr; gap: 1rem; align-items: start; }
+.spot .thumb { display: block; width: 5rem; aspect-ratio: 1; object-fit: cover; border-radius: .4rem; }
+.walks svg.thumb { display: block; }
+.walks details > div > p:first-of-type { margin-top: 0; }
+.walks .thumb { width: 5rem; aspect-ratio: 1; object-fit: cover; border-radius: .4rem; background: #c5d5dc; }
+.credits { display: grid; gap: 1.25rem 3rem; margin-top: 2rem; }
+.credits li { display: grid; grid-template-columns: 5rem 1fr; gap: 1rem; align-items: center; }
+.credits img { width: 5rem; aspect-ratio: 1; object-fit: cover; border-radius: .4rem; }
+.credits strong, .credits span { display: block; }
+.credits span { font-size: 1rem; line-height: 1.45; }
+.p-credits .top { min-height: 0; }
+.p-credits .top h1 { padding-top: 2rem; }
+
 /* House */
 .sos { margin-top: 1.25rem; padding: 1.4rem 1.25rem .6rem; border-radius: .5rem; background: var(--night); color: var(--white); }
 .sos a { color: var(--white); }
@@ -268,11 +287,12 @@ h1 {
   background: repeating-linear-gradient(90deg, #fff 0 .6rem, #fff0 .6rem 1.3rem) .5rem 50% / calc(100% - 1rem) 2px no-repeat, #2d4654;
 }
 .walks { margin-top: 1.75rem; border-bottom: 1px solid #11283633; }
-.walks summary { display: grid; grid-template-columns: 1fr auto 1rem; align-items: center; gap: 1rem; padding: 1.1rem 0; border-top: 1px solid #11283633; cursor: pointer; list-style: none; }
+.walks summary { display: grid; grid-template-columns: 5rem 1fr auto .8rem; align-items: center; gap: .9rem; padding: .8rem 0; border-top: 1px solid #11283633; cursor: pointer; list-style: none; }
 .walks summary::-webkit-details-marker { display: none; }
-.walks summary::after { content: ""; width: .6rem; height: .6rem; margin-top: -.3rem; border: solid var(--rust); border-width: 0 2px 2px 0; rotate: 45deg; transition: rotate .2s; }
+.walks summary::after { grid-column: 4; content: ""; width: .6rem; height: .6rem; margin-top: -.3rem; border: solid var(--rust); border-width: 0 2px 2px 0; rotate: 45deg; transition: rotate .2s; }
 .walks [open] summary::after { rotate: 225deg; margin-top: .3rem; }
 .walks strong { display: block; font: 400 1.4rem/1.2 var(--serif); letter-spacing: -.015em; }
+.walks .what:last-child { grid-column: 2 / 4; }
 .walks .what span { display: block; margin-top: .25rem; font-size: 1rem; line-height: 1.4; color: #3f5868; }
 .walks .dist { font: 400 1.5rem/1 var(--serif); letter-spacing: -.02em; white-space: nowrap; color: var(--rust); }
 .walks summary:hover strong { color: var(--rust); }
@@ -364,6 +384,16 @@ footer a { color: var(--white); text-underline-offset: .2em; }
   .sos { display: grid; grid-template-columns: auto 1fr; gap: 4rem; align-items: center; padding: 2.5rem; }
   .sos .facts { margin: 0; }
   .sos .facts div:first-child { border: 0; }
+  .wide img { aspect-ratio: 16 / 7; }
+  .wide { margin-top: 2.5rem; }
+  .walks summary { grid-template-columns: 8rem 1fr auto 1rem; gap: 1.75rem; }
+  .walks .thumb { width: 8rem; aspect-ratio: 3 / 2; }
+  .walks svg.thumb { width: 5.5rem; aspect-ratio: 1; justify-self: center; }
+  .spot { grid-template-columns: 7rem 1fr; gap: 1.5rem; }
+  .spot .thumb { width: 7rem; }
+  .walks details > div { padding-left: 9.75rem; }
+  .walks details .pic { max-width: 38rem; }
+  .credits { grid-template-columns: 1fr 1fr; }
   .bins { max-width: 46rem; gap: 3rem; }
   .roads li { grid-template-columns: 19rem 1fr 7.5rem; align-items: center; }
   .roads b { grid-column: 3; text-align: right; }
