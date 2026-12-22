@@ -6,6 +6,7 @@ It is not connected to the lodge PC, the panel or bookings. Nothing here is priv
 
 Looks like the lodge TV welcome (`c5l-panel/web/tv-screen.css`): night-blue ground, Gelasio and
 Selawik fonts (SIL OFL, licences in `fonts/`), the lodge crest and the logo's orange and teal.
+The arch is the lodge's stained-glass front door: it frames the menu photos and the leadlight pictures on the Games page.
 
 ## What is in it
 
@@ -26,10 +27,10 @@ Selawik fonts (SIL OFL, licences in `fonts/`), the lodge crest and the logo's or
 | `icon.svg` | Tab icon |
 | `_headers` | Security and cache headers for Cloudflare Pages and Netlify |
 | `tools/build-images.sh` | Rebuilds `img/` from the lodge photos (folders given in `PHOTOS_WEB` and `PHOTOS_AIR`) |
+| `tools/make-glass.py` | Draws the leadlight pictures (inline SVG in `games.html` and the home menu) |
 | `tools/make-card.py`, `print/` | The fridge card |
 
-First load on a phone is about 110 KB (photo, two fonts, CSS). The gallery adds about 1.5 MB, loaded as guests
-scroll and cached for offline. The whole folder is under 2 MB.
+The whole site is about 2.5 MB, saved on the first visit so every page opens offline.
 
 ## What's on (events.json)
 
@@ -76,6 +77,8 @@ The same address is on the lodge TV, in the Wi-Fi card. Never print the Wi-Fi pa
 - **Text:** edit the page. The header, tabs and footer are repeated in each inner page, so change all four.
 - **New page:** add it to the menu in `index.html`, the tabs in each inner page, and `CORE` in `sw.js`.
 - **Check-in and check-out times:** the `times` list in the `stay` section.
+- **Photos from the lodge's website** (`glass`, `summit`, `fireside`, `gate`, `lift`, `pheasant`) were resized from the copies in the
+  cirque-shop design project, not by `build-images.sh`.
 - **Photos:** add the file to `tools/build-images.sh`, run it, then add the `<li>` to the gallery with real alt text.
 - **Events:** never edit `events.json` by hand; the next run overwrites it.
 - **After any change** to a file the page loads, bump `CACHE` in `sw.js` (add one to the number) so guests who
@@ -90,7 +93,7 @@ Wi-Fi password and where the key lockbox is. Changed from the folder, because it
 - Power outages: now AusNet 13 17 99 (the folder had 13 16 88, which is no Victorian power company's number).
 - Mt Buller via ferrata: ages 13 and over, with height, weight and experience rules (the folder said all ages and fitness levels).
 - Telephone Box Junction cafe opens in winter only, so the summer ideas no longer send people there for coffee.
-- Mansfield is 23 minutes away (the folder said both 15 and 23).
+- Mansfield is about 20 minutes away (the folder said both 15 and 23; Olivier, 22 Dec 2026).
 - No fire in the hearth in the summer ideas: the house rules say never in summer.
 - Mt Buller's height (1,861 m in the folder) is left out; the summit is about 1,805 m.
 

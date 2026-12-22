@@ -11,10 +11,11 @@
   <link rel="preload" href="fonts/selawik-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="guide.css">
 </head>
-<body class="inner">
+<body class="inner p-food">
   <a class="skip" href="#main">Skip to the guide</a>
 
   <header class="top">
+    <picture class="top-photo"><img src="img/dining.webp" width="1000" height="750" fetchpriority="high" alt="A round timber dining table and a daybed with fur throws, beside a stone wall."></picture>
     <div class="wrap">
       <a class="home" href="./">
       <svg class="crest" viewBox="0 0 400 68" fill="none" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
@@ -59,51 +60,63 @@
 
   <main id="main" class="page">
     <div class="wrap">
-      <nav class="jump" aria-label="On this page"><ul>
+      <nav class="chipnav" aria-label="On this page"><ul class="chips">
       <li><a href="#close">Close by</a></li><li><a href="#mansfield">Mansfield dinner</a></li><li><a href="#coffee">Coffee and breakfast</a></li><li><a href="#mountain">On the mountain</a></li><li><a href="#groceries">Groceries</a></li>
       </ul></nav>
       <p class="key">Dinner ends around 8pm here. That’s the local norm, so book and go early. Hours change with the season, so ring first.</p>
 
       <section id="close" aria-labelledby="close-h">
       <h2 id="close-h">Close by</h2>
-      <article><h3>Hunt Club Hotel, “The Jig”</h3><p class="meta">1870 Mt Buller Rd, Merrijig. <a href="tel:+61357775508">03 5777 5508</a></p>
+      <div class="cols">
+      <article><h3>Hunt Club Hotel, “The Jig”</h3><p class="meta">1870 Mt Buller Rd, Merrijig</p>
       <p>Our local, established in 1873. A 90-seat bistro with an open fire, a long wine list, outdoor seating and a kids’ menu. Book by phone. They don’t take email bookings.</p>
-      <p>Monday to Thursday from 3pm, Friday to Sunday from late morning. Lunch Friday to Sunday 12 to 2.30pm, dinner nightly 5.30 to 8pm.</p></article>
+      <p>Monday to Thursday from 3pm, Friday to Sunday from late morning. Lunch Friday to Sunday 12 to 2.30pm, dinner nightly 5.30 to 8pm.</p><a class="call" href="tel:+61357775508">Call 03 5777 5508</a></article>
       <article><h3>Delatite Winery</h3><p class="meta">Corner of Pollards and Stoneys Rds. Kitchen 11am to 4pm daily</p>
       <p>A beautiful stop between the lodge and Mansfield. Biodynamic wines, a lovely restaurant and grazing platters. Book ahead for weekends.</p></article>
-      <article><h3>Mirimbah Store</h3><p class="meta">Mt Buller Rd, at the resort gate. <a href="tel:+61357775846">03 5777 5846</a></p>
-      <p>Takeaway food, supplies and a cold beer after a Delatite loop. Petrol is 24 hours, but store and kitchen hours change, so phone ahead or ask us.</p></article>
+      <article><h3>Mirimbah Store</h3><p class="meta">Mt Buller Rd, at the resort gate</p>
+      <p>Takeaway food, supplies and a cold beer after a Delatite loop. Petrol is 24 hours, but store and kitchen hours change, so phone ahead or ask us.</p><a class="call" href="tel:+61357775846">Call 03 5777 5846</a></article>
       <article><h3>Merrijig Motor Inn</h3><p>A good, quick meal and basic supplies.</p></article>
+      </div>
       </section>
 
       <section id="mansfield" aria-labelledby="mansfield-h">
       <h2 id="mansfield-h">Dinner and drinks in Mansfield</h2>
-      <article><h3>Anvil Brewing</h3><p class="meta">Booking essential. <a href="tel:+61357080114">03 5708 0114</a></p><p>Mansfield’s best beer garden: north-facing, with an open fireplace, a pizza oven and walls painted by one of Melbourne’s top street artists.</p></article>
-      <article><h3>The Fields</h3><p class="meta"><a href="tel:+61357525341">03 5752 5341</a></p><p>Casual and fun, with great cocktails and an inspired Asian fusion menu.</p></article>
-      <article><h3>Stallion</h3><p class="meta"><a href="tel:+61357139905">03 5713 9905</a></p><p>Our favourite Italian in Mansfield. Exceptional Mediterranean fusion food and an impressive tequila collection.</p></article>
-      <article><h3>The Delatite Hotel</h3><p class="meta">Booking recommended. <a href="tel:+61357752004">03 5775 2004</a></p><p>A true local institution. Bistro, beer garden, open fire, and a drive-through bottle shop for something to bring home.</p></article>
+      <div class="cols">
+      <article><h3>Anvil Brewing</h3><p class="meta">Booking essential</p><p>Mansfield’s best beer garden: north-facing, with an open fireplace, a pizza oven and walls painted by one of Melbourne’s top street artists.</p><a class="call" href="tel:+61357080114">Call 03 5708 0114</a></article>
+      <article><h3>The Fields</h3><p>Casual and fun, with great cocktails and an inspired Asian fusion menu.</p><a class="call" href="tel:+61357525341">Call 03 5752 5341</a></article>
+      <article><h3>Stallion</h3><p>Our favourite Italian in Mansfield. Exceptional Mediterranean fusion food and an impressive tequila collection.</p><a class="call" href="tel:+61357139905">Call 03 5713 9905</a></article>
+      <article><h3>The Delatite Hotel</h3><p class="meta">Booking recommended</p><p>A true local institution. Bistro, beer garden, open fire, and a drive-through bottle shop for something to bring home.</p><a class="call" href="tel:+61357752004">Call 03 5775 2004</a></article>
+      </div>
       </section>
 
       <section id="coffee" aria-labelledby="coffee-h">
       <h2 id="coffee-h">Coffee and breakfast</h2>
-      <article><h3>Mansfield Coffee Merchant</h3><p class="meta"><a href="tel:+61357791703">03 5779 1703</a></p><p>One of Victoria’s finest roasters, with a buzzing café and an all-day menu made from local produce.</p></article>
+      <div class="cols">
+      <article><h3>Mansfield Coffee Merchant</h3><p>One of Victoria’s finest roasters, with a buzzing café and an all-day menu made from local produce.</p><a class="call" href="tel:+61357791703">Call 03 5779 1703</a></article>
       <article><h3>The Produce Store</h3><p class="meta">Mansfield. Locals call it “Proddy”</p><p>Rustic, warm and wonderful for breakfast or lunch. Local wines, artisan produce and takeaway.</p></article>
+      </div>
       </section>
+
+      <figure class="band"><img src="img/pheasant.webp" width="1200" height="900" loading="lazy" decoding="async" alt="A carved pheasant on a stone wall, with the snowy ridge of Mt Buller behind."><figcaption>Snow on Mt Buller</figcaption></figure>
 
       <section id="mountain" aria-labelledby="mountain-h">
       <h2 id="mountain-h">On the mountain</h2>
+      <div class="cols">
       <article><h3>Mt Buller winter favourites</h3><p>Harry Burns, Spurs and The Arlberg. Tirol for pasta, Koflers for hot chocolate, and Pension Grimus for the most authentic schnitzel on the mountain.</p></article>
-      <article><h3>Stirling Café</h3><p class="meta">Mt Stirling. Weekends 10am to 3pm, 5 December to Easter</p><p>Barista coffee and homemade pastry. Ring the resort before a special trip: <a href="tel:+61357776077">03 5777 6077</a>.</p></article>
+      <article><h3>Stirling Café</h3><p class="meta">Mt Stirling. Weekends 10am to 3pm, 5 December to Easter</p><p>Barista coffee and homemade pastry. Ring the resort before a special trip.</p><a class="call" href="tel:+61357776077">Call 03 5777 6077</a></article>
       <article><h3>Telephone Box Junction Café</h3><p class="meta">Mt Stirling. Daily 9am to 3.30pm, late June to 1 October</p><p>Coffee, light meals and toilets at the start of the TBJ walks. Worth the drive for the view alone.</p></article>
+      </div>
       </section>
 
       <section id="groceries" aria-labelledby="groceries-h">
       <h2 id="groceries-h">Groceries and supplies</h2>
-      <p>Mansfield is best for a full shop, about 23 minutes away. IGA and Foodworks are both well stocked and generally open 8am to 8pm, seven days. There are two pharmacies in town. Look for Milawa Bakery sourdough, the local benchmark.</p>
+      <p>Mansfield is best for a full shop, about 20 minutes away. IGA and Foodworks are both well stocked and generally open 8am to 8pm, seven days. There are two pharmacies in town. Look for Milawa Bakery sourdough, the local benchmark.</p>
       <p>For something closer, try the Merrijig Motor Inn or Mirimbah Store. For the hours of Merrijig’s own shop, bakery and post office, ask us. We’d rather tell you than have you find a locked door.</p>
       </section>
     </div>
   </main>
+
+  <svg class="ridge to-foot" viewBox="0 0 400 24" preserveAspectRatio="none" aria-hidden="true"><path d="M0 24V16l30-4 18-8 20 10 22-14 26 18 16-4 30 6 26-8 22 6 30-10 24 8 36-8 32 6 20-4 50 10v10z"/></svg>
 
   <footer>
     <div class="wrap">

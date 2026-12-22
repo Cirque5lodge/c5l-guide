@@ -11,10 +11,14 @@
   <link rel="preload" href="fonts/selawik-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="guide.css">
 </head>
-<body class="inner">
+<body class="inner p-house">
   <a class="skip" href="#main">Skip to the guide</a>
 
   <header class="top">
+    <picture class="top-photo">
+      <source media="(min-width: 701px)" srcset="img/glass-1600.webp">
+      <img src="img/glass-900.webp" width="900" height="600" fetchpriority="high" alt="The stained-glass arch over the lodge’s front door, lit from inside.">
+    </picture>
     <div class="wrap">
       <a class="home" href="./">
       <svg class="crest" viewBox="0 0 400 68" fill="none" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
@@ -59,78 +63,77 @@
 
   <main id="main" class="page">
     <div class="wrap">
-      <nav class="jump" aria-label="On this page"><ul>
+      <nav class="chipnav" aria-label="On this page"><ul class="chips">
       <li><a href="#emergency">Emergency</a></li><li><a href="#know">Good to know</a></li><li><a href="#works">How things work</a></li><li><a href="#bins">Bins</a></li><li><a href="#checkout">Checking out</a></li>
       </ul></nav>
 
       <section id="emergency" aria-labelledby="emergency-h">
       <h2 id="emergency-h">Emergency and contacts</h2>
+      <div class="sos">
+      <p class="big"><a href="tel:000"><span>In an emergency, call</span> 000</a></p>
       <dl class="facts">
-      <div><dt>Emergency</dt><dd><a href="tel:000">000</a></dd></div>
       <div><dt>Text Ingrid and Nick</dt><dd><a href="sms:+61409252548">0409 25 25 48</a></dd></div>
       <div><dt>Fire and emergency information (VicEmergency)</dt><dd><a href="tel:1800226226">1800 226 226</a></dd></div>
       <div><dt>Police, not urgent</dt><dd><a href="tel:131444">131 444</a></dd></div>
       <div><dt>Power outages (AusNet)</dt><dd><a href="tel:131799">13 17 99</a></dd></div>
       <div><dt>Mt Buller and Mt Stirling resort</dt><dd><a href="tel:+61357776077">03 5777 6077</a></dd></div>
       </dl>
+      </div>
       <p class="key">The fire extinguisher and first aid kit are under the kitchen sink. Please take a moment to find them.</p>
       </section>
 
       <section id="know" aria-labelledby="know-h">
       <h2 id="know-h">Good to know</h2>
-      <h3>Smoking and vaping</h3>
-      <p>Please keep both off the property entirely, for the sake of the alpine environment and the lodge itself.</p>
-      <h3>Pets</h3>
-      <p>Pets can’t join you on this trip. We have ducks and chickens who’d rather not have company. Goats are coming soon.</p>
-      <h3>Quiet after 10pm</h3>
-      <p>Sound carries easily to our neighbours, so we ask for quiet evenings. The mountain is better enjoyed early anyway.</p>
-      <h3>The fireplace</h3>
-      <p>It’s a joy in winter. Please use it only if you’re experienced with open fires, and never during summer. Firewood and firelighters are beside the hearth, with extra wood in the basket.</p>
-      <h3>The garden</h3>
-      <p>Our garden is a labour of love: a permaculture food forest, growing season by season. The deer-proof fence keeps it alive, so please shut and lock the gate whenever you pass through.</p>
-      <h3>The parrots</h3>
-      <p>Beautiful but persistent. Please don’t feed them.</p>
+      <div class="cols">
+      <article><h3>Smoking and vaping</h3><p>Please keep both off the property entirely, for the sake of the alpine environment and the lodge itself.</p></article>
+      <article><h3>Pets</h3><p>Pets can’t join you on this trip. We have ducks and chickens who’d rather not have company. Goats are coming soon.</p></article>
+      <article><h3>Quiet after 10pm</h3><p>Sound carries easily to our neighbours, so we ask for quiet evenings. The mountain is better enjoyed early anyway.</p></article>
+      <article><h3>The fireplace</h3><p>It’s a joy in winter. Please use it only if you’re experienced with open fires, and never during summer. Firewood and firelighters are beside the hearth, with extra wood in the basket.</p></article>
+      <article><h3>The garden</h3><p>Our garden is a labour of love: a permaculture food forest, growing season by season. The deer-proof fence keeps it alive, so please shut and lock the gate whenever you pass through.</p></article>
+      <article><h3>The parrots</h3><p>Beautiful but persistent. Please don’t feed them.</p></article>
+      </div>
       </section>
+
+      <figure class="band"><img src="img/gate.webp" width="1200" height="900" loading="lazy" decoding="async" alt="The garden gate and flower beds beside the lodge, with snow on Mt Buller behind."><figcaption>Please shut the garden gate</figcaption></figure>
 
       <section id="works" aria-labelledby="works-h">
       <h2 id="works-h">How things work</h2>
-      <h3>Internet and TV</h3>
-      <p>We’re on Starlink: fast, with no data limits, so stream freely. The Wi-Fi name and password are on the lodge TV and in the folder at the lodge. There is no free-to-air TV. Use your own Netflix or Stan login, and log out when you leave.</p>
-      <h3>Heating</h3>
-      <p>In winter the fireplace heats the whole house. Each bedroom also has a wall heater. Please turn these off if you head out.</p>
-      <h3>Laundry</h3>
-      <p>The washer and dryer are in the laundry room, with instructions on top of the dryer. After each dryer cycle, slide out the water tank at the top left, empty it into the sink and clear the lint filter.</p>
-      <p>Gloves and small items dry well on the vintage magazine rack near the fire. Tuck them inside the rack, not on top.</p>
-      <h3>Bathroom</h3>
-      <p>The bath is lovely and deep. Use the wall handrail and the anti-slip mat when you step in and out.</p>
-      <h3>Linen and towels</h3>
-      <p>Fresh linen is provided, with one towel and one face washer for each guest. Please don’t use additional towels. If you need extra linen on a longer stay, we can arrange it for a small fee.</p>
+      <div class="cols">
+      <article><h3>Internet and TV</h3><p>We’re on Starlink: fast, with no data limits, so stream freely. The Wi-Fi name and password are on the lodge TV and in the folder at the lodge. There is no free-to-air TV. Use your own Netflix or Stan login, and log out when you leave.</p></article>
+      <article><h3>Heating</h3><p>In winter the fireplace heats the whole house. Each bedroom also has a wall heater. Please turn these off if you head out.</p></article>
+      <article><h3>Laundry</h3><p>The washer and dryer are in the laundry room, with instructions on top of the dryer. After each dryer cycle, slide out the water tank at the top left, empty it into the sink and clear the lint filter.</p>
+      <p>Gloves and small items dry well on the vintage magazine rack near the fire. Tuck them inside the rack, not on top.</p></article>
+      <article><h3>Bathroom</h3><p>The bath is lovely and deep. Use the wall handrail and the anti-slip mat when you step in and out.</p></article>
+      <article><h3>Linen and towels</h3><p>Fresh linen is provided, with one towel and one face washer for each guest. Please don’t use additional towels. If you need extra linen on a longer stay, we can arrange it for a small fee.</p></article>
+      </div>
       </section>
 
       <section id="bins" aria-labelledby="bins-h">
       <h2 id="bins-h">Bins and compost</h2>
-      <dl class="facts">
-      <div><dt>Red bin, beside the woodshed</dt><dd>General waste</dd></div>
-      <div><dt>Yellow bin, beside the woodshed</dt><dd>Glass, plastic, paper, cans</dd></div>
-      <div><dt>Black compost bin, front garden</dt><dd>Food scraps, no meat</dd></div>
-      </dl>
+      <ul class="bins">
+      <li><svg viewBox="0 0 80 96" aria-hidden="true"><path fill="#c8372d" d="M8 14h58q8 0 8 8v6H4v-8q0-6 4-6Z"/><path fill="#3a5160" d="M9 32h62l-6 54H15Z"/><circle cx="60" cy="86" r="8" fill="#0b1b25"/><circle cx="60" cy="86" r="3" fill="#3a5160"/></svg><h3>Red lid</h3><p>General waste. Beside the woodshed.</p></li>
+      <li><svg viewBox="0 0 80 96" aria-hidden="true"><path fill="#f0b429" d="M8 14h58q8 0 8 8v6H4v-8q0-6 4-6Z"/><path fill="#3a5160" d="M9 32h62l-6 54H15Z"/><circle cx="60" cy="86" r="8" fill="#0b1b25"/><circle cx="60" cy="86" r="3" fill="#3a5160"/></svg><h3>Yellow lid</h3><p>Glass, plastic, paper and cans. Beside the woodshed.</p></li>
+      <li><svg viewBox="0 0 80 96" aria-hidden="true"><path fill="#1c2b33" d="M22 12h36l4 10H18Z"/><path fill="#26373f" d="M17 26h46l12 62H5Z"/><path fill="#7ba65a" d="M40 72c-16-2-19-16-16-26 12 1 18 8 16 26Zm2 0c-1-14 5-20 15-21 2 10-3 19-15 21Z"/></svg><h3>Black compost</h3><p>Food scraps, but no meat. In the front garden.</p></li>
+      </ul>
       </section>
 
       <section id="checkout" aria-labelledby="checkout-h">
       <h2 id="checkout-h">Checking out</h2>
       <p>Check-out is at 10am. This is everything the housekeeper needs from you:</p>
-      <ol class="steps">
-      <li>Wash the dishes, and wipe down the benches and stove.</li>
-      <li>Leave linen on the beds and used towels in the bath.</li>
-      <li>Take rubbish to the bins and food scraps to the compost.</li>
-      <li>Turn off all wall heaters.</li>
-      <li>Close all windows and doors.</li>
-      <li>Return the keys to the lockbox.</li>
-      </ol>
+      <ul class="ticks">
+      <li><label><input type="checkbox"><span>Wash the dishes, and wipe down the benches and stove.</span></label></li>
+      <li><label><input type="checkbox"><span>Leave linen on the beds and used towels in the bath.</span></label></li>
+      <li><label><input type="checkbox"><span>Take rubbish to the bins and food scraps to the compost.</span></label></li>
+      <li><label><input type="checkbox"><span>Turn off all wall heaters.</span></label></li>
+      <li><label><input type="checkbox"><span>Close all windows and doors.</span></label></li>
+      <li><label><input type="checkbox"><span>Return the keys to the lockbox.</span></label></li>
+      </ul>
       <p>If anything broke, ran out or needs attention, please leave a note on the kitchen table. There’s a notepad in the third kitchen drawer. It helps us enormously.</p>
       </section>
     </div>
   </main>
+
+  <svg class="ridge to-foot" viewBox="0 0 400 24" preserveAspectRatio="none" aria-hidden="true"><path d="M0 24V16l30-4 18-8 20 10 22-14 26 18 16-4 30 6 26-8 22 6 30-10 24 8 36-8 32 6 20-4 50 10v10z"/></svg>
 
   <footer>
     <div class="wrap">
