@@ -423,7 +423,7 @@ footer a { color: var(--white); text-underline-offset: .2em; }
   .swaga .lead::after { background: linear-gradient(#11283600 40%, #11283699 75%, #112836); }
   .swaga .lead img { object-position: 50% 55%; }
   .wordmark { width: 10rem; }
-  .arcade { grid-template-columns: repeat(auto-fit, minmax(max(9rem, 13%), 1fr)); gap: 2rem 1.4rem; }
+  .arcade { grid-template-columns: repeat(3, 1fr); gap: 2rem 1.4rem; }
   .ride { grid-template-columns: 1fr 1fr; }
   .credits { grid-template-columns: 1fr 1fr; }
   .bins { max-width: 46rem; gap: 3rem; }
@@ -438,3 +438,4 @@ footer a { color: var(--white); text-underline-offset: .2em; }
   .page .shelf h2 { font-size: 1.85rem; }
   .lawn { grid-template-columns: 15.5rem 1fr; gap: 4rem; align-items: center; }
 }
+@media (min-width: 1000px) { .arcade { grid-template-columns: repeat(6, 1fr); } }
