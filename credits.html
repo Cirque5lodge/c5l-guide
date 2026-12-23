@@ -5,47 +5,41 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Photo credits: Cirque 5 Lodge guest guide</title>
   <meta name="description" content="Who took the photos in the Cirque 5 Lodge guest guide, and their licences.">
-  <meta name="theme-color" content="#112836">
+  <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/gelasio-latin-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/selawik-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site-header/site-header.css">
   <link rel="stylesheet" href="guide.css">
 </head>
 <body class="inner p-credits">
   <a class="skip" href="#main">Skip to the guide</a>
 
-  <header class="top">
+  <header class="sh">
+    <a class="sh-logo" href="https://cirque5lodge.com/"><img src="site-header/logo.png" width="400" height="192" alt="Cirque 5 Lodge"></a>
+    <button class="sh-toggle" type="button" popovertarget="sh-menu" aria-label="Menu"><i></i><i></i><i></i></button>
+    <nav class="sh-nav" id="sh-menu" popover aria-label="Cirque 5 Lodge">
+      <ul>
+        <li><a href="https://cirque5lodge.com/">Home</a></li>
+        <li><a href="https://cirque5lodge.com/en/overview">Overview</a></li>
+        <li><a href="https://cirque5lodge.com/en/gallery">Gallery</a></li>
+        <li><a href="https://cirque5lodge.com/en/live-feed">Live Feed</a></li>
+        <li><a href="https://shop.cirque5lodge.com/">Shop</a></li>
+        <li><a href="https://cirque5lodge.com/en/contact1">Contact</a></li>
+        <li><a href="https://guide.cirque5lodge.com/" aria-current="true">Guide</a></li>
+      </ul>
+      <a class="sh-book" href="https://checkout.lodgify.com/en/cirque5/662057/reservation?currency=AUD">Book Now</a>
+    </nav>
+  </header>
+
+  <div class="top">
     
     <div class="wrap">
-      <a class="home" href="./">
-      <svg class="crest" viewBox="0 0 400 68" fill="none" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
-        <defs>
-          <path id="pine" d="M0 0l-5 11 3-1-5 10 4-1-6 10h7v5h4v-5h7l-6-10 4 1-5-10 3 1Z"/>
-          <g id="grove" fill="currentColor">
-            <use href="#pine" transform="translate(124 23) scale(.9)"/>
-            <use href="#pine" transform="translate(141 17) scale(1.15)"/>
-            <use href="#pine" transform="translate(158 31) scale(.82)"/>
-            <use href="#pine" transform="translate(172 42) scale(.57)"/>
-          </g>
-        </defs>
-        <g stroke="#ffb367" stroke-width="2.6">
-          <path d="M184 6h32M177 11h46M172 16h33m17 0h6"/>
-          <path stroke="#ff8d4e" d="M185 21h15m27 0h5m-42 5h6m36 0h3"/>
-        </g>
-        <g stroke="currentColor" stroke-width="2.25">
-          <path d="M2 52h110l9-4m29-12 11-9 14-9 17 16 23-23 24 25 10 4m30 8 9 4h110"/>
-          <path d="M29 58h74l9-2m176 0 9 2h74" opacity=".55"/>
-        </g>
-        <path fill="currentColor" d="M175 22q13 17 27 22l-19 4-20-5-6-7 13 5-7-10 14 8-8-12 13 9Zm40-7 25 29-27-2-13-9 12 4-7-11 15 12-10-17 17 17Z"/>
-        <path fill="#92dfd2" d="M202 43q21 3-2 9c-18 5 19 4 9 15h-18c15-8-31-12 4-18q12-2 7-6Z"/>
-        <use href="#grove"/>
-        <use href="#grove" transform="translate(400 0) scale(-1 1)"/>
-      </svg>
-      <span>Cirque 5 Lodge guide</span></a>
+      <a class="home" href="./">Guest guide</a>
       <h1>Photo credits</h1>
       <p>Thank you to the people who share their photos of this place.</p>
     </div>
-  </header>
+  </div>
 
   <nav class="tabs" aria-label="Guide pages">
     <div class="wrap">

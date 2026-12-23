@@ -18,6 +18,7 @@ The arch is the lodge's stained-glass front door: it frames the menu photos and 
 | `food.html` | Places to eat, and groceries |
 | `games.html` | Board games and badminton |
 | `credits.html` | Who took each photo from outside, with its licence. Linked from every footer |
+| `site-header/` | The header from cirque5lodge.com (Lodgify): same links, logo and font (Roboto, SIL OFL). No script. The same folder is in the shop repo (`cirque5-lodge-shop`, `public/site-header/`): change both |
 | `guide.css` | All styles. Mobile first, one breakpoint at 701px |
 | `guide.js`, `sw.js` | Registers the offline copy (after one visit the page opens with no signal) and draws the "What's on" list from `events.json` |
 | `events.json` | Next 8 weeks of local events. Written by the Action, never by hand |
@@ -79,6 +80,7 @@ The same address is on the lodge TV, in the Wi-Fi card. Never print the Wi-Fi pa
 
 ## Changing it
 
+- **Site header:** the links are in all six pages, and in the shop's page. When a link changes on cirque5lodge.com, change them all. Book Now opens in AUD.
 - **Text:** edit the page. The header, tabs and footer are repeated in each inner page, so change all four.
 - **New page:** add it to the menu in `index.html`, the tabs in each inner page, and `CORE` in `sw.js`.
 - **Check-in and check-out times:** the `times` list in the `stay` section.
