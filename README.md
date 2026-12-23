@@ -14,7 +14,7 @@ The arch is the lodge's stained-glass front door: it frames the menu photos and 
 |---|---|
 | `index.html` | Home: menu, live view link, the owners' welcome, gallery, check-in and check-out, events, area |
 | `house.html` | Contacts, house notes, how things work, bins, checking out |
-| `things-to-do.html` | Swimming, walks, family days, bikes, horses, wine, winter, shuttle, drive times, calendar |
+| `things-to-do.html` | Swimming, walks, family days, bikes, Swaga shuttles, horses, wine, winter, drive times, calendar |
 | `food.html` | Places to eat, and groceries |
 | `games.html` | Board games and badminton |
 | `credits.html` | Who took each photo from outside, with its licence. Linked from every footer |
@@ -26,6 +26,7 @@ The arch is the lodge's stained-glass front door: it frames the menu photos and 
 | `fonts/` | Gelasio and Selawik, copied from the lodge TV |
 | `img/` | Resized WebP copies of the lodge photos, all EXIF and GPS removed |
 | `img/web/` | Photos of the area from Wikimedia Commons and Flickr (CC0, CC BY, CC BY-SA). Adding one: check the licence at its source and add it to `credits.html` |
+| `img/swaga/` | Photos from swaga.travel, used with their permission (23 Dec 2026). Only for Swaga's part of the guide |
 | `icon.svg` | Tab icon |
 | `_headers` | Security and cache headers for Cloudflare Pages and Netlify |
 | `tools/build-images.sh` | Rebuilds `img/` from the lodge photos (folders given in `PHOTOS_WEB` and `PHOTOS_AIR`) |
@@ -100,6 +101,9 @@ Wi-Fi password and where the key lockbox is. Changed from the folder, because it
 - Mansfield is about 20 minutes away (the folder said both 15 and 23; Olivier, 22 Dec 2026).
 - No fire in the hearth in the summer ideas: the house rules say never in summer.
 - Mt Buller's height (1,861 m in the folder) is left out; the summit is about 1,805 m.
+- The "Local's Day Out" shuttle is now Swaga (same vans, newer times). Fares, times and dates are from swaga.travel, 23 Dec 2026.
+  They run to 29 March 2027: take them down or renew them after that.
+- The Alpine Epic was closed for rebuilding on 23 Dec 2026 (resort trail report). Remove that line when it reopens.
 
 Prices, hours and shuttle times go out of date. Check them each season.
 
