@@ -28,7 +28,7 @@ The arch is the lodge's stained-glass front door: it frames the menu photos and 
 | `img/` | Resized WebP copies of the lodge photos, all EXIF and GPS removed |
 | `img/web/` | Photos of the area from Wikimedia Commons and Flickr (CC0, CC BY, CC BY-SA). Adding one: check the licence at its source and add it to `credits.html` |
 | `img/swaga/` | Photos from swaga.travel, used with their permission (23 Dec 2026). Only for Swaga's part of the guide |
-| `favicon.png` | Tab icon, the same file cirque5lodge.com uses |
+| `favicon-96.png`, `apple-touch-icon.png` | Tab and phone home screen icons, made from the logo cirque5lodge.com uses for its tab icon |
 | `_headers` | Security and cache headers for Cloudflare Pages and Netlify |
 | `tools/build-images.sh` | Rebuilds `img/` from the lodge photos (folders given in `PHOTOS_WEB` and `PHOTOS_AIR`) |
 | `tools/make-glass.py` | Draws the leadlight pictures (inline SVG in `games.html` and the home menu) |
