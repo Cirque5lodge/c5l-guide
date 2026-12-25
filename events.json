@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "source": "https://www.mansfieldmtbuller.com.au/event-search/",
   "events": [
     {
@@ -29,6 +29,13 @@
       "end": "2027-01-01",
       "town": "Mansfield",
       "url": "https://www.mansfieldmtbuller.com.au/listing/the-humbuckin-pickups-mansfield/"
+    },
+    {
+      "title": "Mansfield Botanic Parkrun",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "town": "Mansfield",
+      "url": "https://www.mansfieldmtbuller.com.au/listing/mansfield-botanic-parkrun-mansfield/"
     },
     {
       "title": "Victorian Enduro Tour 2027",
