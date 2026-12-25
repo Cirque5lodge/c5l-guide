@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "source": "https://www.mansfieldmtbuller.com.au/event-search/",
   "events": [
     {
@@ -57,6 +57,13 @@
       "end": "2027-02-07",
       "town": "Mount Buller",
       "url": "https://www.mansfieldmtbuller.com.au/listing/2027-auscycling-downhill-national-series-mount-buller/"
+    },
+    {
+      "title": "Hut 2 Hut Trail Festival",
+      "start": "2027-02-19",
+      "end": "2027-02-21",
+      "town": "Mount Buller",
+      "url": "https://www.mansfieldmtbuller.com.au/listing/hut-2-hut-trail-festival-mount-buller/"
     }
   ]
 }
