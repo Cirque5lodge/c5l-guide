@@ -26,6 +26,8 @@ self.addEventListener("activate", (e) => {
 self.addEventListener("fetch", (e) => {
   const req = e.request;
   if (req.method !== "GET" || new URL(req.url).origin !== location.origin) return;
+  // player/ is the video player the website's live view loads. It is no part of the guide.
+  if (new URL(req.url).pathname.startsWith("/player/")) return;
   const isPage = req.mode === "navigate";
   // events.json changes daily: network first, the saved copy only when offline.
   const fresh = isPage || new URL(req.url).pathname.endsWith("/events.json");
